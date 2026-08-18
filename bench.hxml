@@ -1,0 +1,7 @@
+-cp src
+-cp bench
+-lib tink_json
+-D analyzer-optimize
+--dce full
+-main bench.Bench
+--interp

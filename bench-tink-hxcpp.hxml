@@ -1,0 +1,8 @@
+-cp src
+-cp bench
+-lib tink_json
+-D analyzer-optimize
+--dce full
+-main bench.BenchTink
+-cpp bin/cpp_tink
+-cmd ./bin/cpp_tink/BenchTink

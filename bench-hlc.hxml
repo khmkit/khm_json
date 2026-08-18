@@ -1,0 +1,9 @@
+-cp src
+-cp bench
+-lib tink_json
+-D analyzer-optimize
+--dce full
+-D hl-ver=1.11.0
+-main bench.Bench
+--hl bin/hlc/main.c
+-cmd clang -O3 -I bin/hlc -I /usr/local/include -I /opt/homebrew/include -I /usr/local/include/hl -L /usr/local/lib -L /opt/homebrew/lib -Wl,-rpath,/usr/local/lib -Wl,-rpath,/opt/homebrew/lib -lhl bin/hlc/main.c -o bin/hlc/bench_hlc && install_name_tool -change libhl.dylib /usr/local/lib/libhl.dylib bin/hlc/bench_hlc 2>/dev/null || true && ./bin/hlc/bench_hlc

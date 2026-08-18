@@ -1,0 +1,38 @@
+{
+	"haxe.configurations": [
+		["test.hxml"],
+		["test-node.hxml"],
+		["bench.hxml"],
+		["bench-node.hxml"],
+		["bench-hxcpp.hxml"],
+		["bench-hlc.hxml"],
+		["bench-jvm.hxml"]
+	],
+	"haxe.exclude": [
+		"js.html.audio",
+		"js.html.eme",
+		"js.html.idb",
+		"js.html.midi",
+		"js.html.push",
+		"js.html.rtc",
+		"js.html.svg",
+		"js.lib.intl",
+		"js.lib.webassembly",
+		"js.html.webgl",
+		"js.html.Audio",
+		"haxe.display",
+		"haxe.rtti"
+	],
+	"[haxe]": {
+		"editor.formatOnSave": true,
+		"editor.formatOnPaste": false
+	},
+	"editor.codeActionsOnSave": {
+		"source.sortImports": "explicit",
+		"source.fixAll": "explicit"
+	},
+	"search.exclude": {
+		"bin": true,
+		"dump": true
+	}
+}

@@ -1,0 +1,8 @@
+-cp src
+-cp tests
+-lib utest
+-D analyzer-optimize
+--dce full
+-main tests.Main
+-js bin/test.js
+-cmd node bin/test.js

@@ -1,0 +1,7 @@
+-cp src
+-cp tests
+-lib utest
+-D analyzer-optimize
+--dce full
+-main tests.Main
+--interp

@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        haxe-version: [ "4.3.7" ]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Setup Haxe
+        uses: HaxeFoundation/setup-haxe@v2
+        with:
+          haxe-version: ${{ matrix.haxe-version }}
+
+      - name: Install Haxelib dependencies
+        run: |
+          haxelib git utest https://github.com/haxe-utest/utest --always
+
+      - name: Run Eval (interp) tests
+        run: haxe test.hxml
+
+      - name: Run Node.js tests
+        run: haxe test-node.hxml
+
+      - name: Run Node.js tests with strict parsing
+        run: haxe -D khm_json_strict test-node.hxml

@@ -1,0 +1,156 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "haxe",
+			"args": "active configuration",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Test (Interp)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"test.hxml"
+			],
+			"group": {
+				"kind": "test",
+				"isDefault": true
+			},
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Test (Node.js)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"test-node.hxml"
+			],
+			"group": "test",
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark (Interp)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark (Node.js)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-node.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark (hxcpp)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-hxcpp.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark (HL/C)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-hlc.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark (JVM)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-jvm.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark Tink (Node.js)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-tink.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		},
+		{
+			"label": "Benchmark Tink (hxcpp)",
+			"type": "process",
+			"command": "haxe",
+			"args": [
+				"bench-tink-hxcpp.hxml"
+			],
+			"presentation": {
+				"clear": true,
+				"reveal": "always"
+			},
+			"problemMatcher": [
+				"$haxe"
+			]
+		}
+	]
+}
